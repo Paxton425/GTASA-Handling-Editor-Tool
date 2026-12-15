@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.SeparatorMenuItem?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToolBar?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="720.0" prefWidth="1200.0" styleClass="app-root" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.application.gtahandlingeditor.controller.MainController">
+
+    <!-- Top: Menu Bar + Main Toolbar + Search/Filter Strip -->
+    <top>
+        <VBox styleClass="top-chrome">
+            <MenuBar styleClass="main-menu-bar">
+                <Menu text="_File">
+                    <MenuItem text="Import File" />
+                    <MenuItem text="Save" />
+                    <MenuItem text="Save As..." />
+                    <MenuItem text="Export..." />
+                    <SeparatorMenuItem />
+                    <MenuItem text="Exit" />
+                </Menu>
+                <Menu text="_Edit">
+                    <MenuItem text="Undo" />
+                    <MenuItem text="Redo" />
+                    <MenuItem text="Reset Changes" />
+                </Menu>
+                <Menu text="_View">
+                    <MenuItem text="Clear Filters" />
+                </Menu>
+                <Menu text="_Help">
+                    <MenuItem text="About GTA Handling Editor" />
+                </Menu>
+            </MenuBar>
+
+            <ToolBar styleClass="main-toolbar">
+                <Button onAction="#handleOpenFile" styleClass="toolbar-btn" text="Import" />
+                <Button styleClass="toolbar-btn" text="Save" />
+                <Button styleClass="toolbar-btn" text="Save As" />
+                <Button onAction="#handleExport" styleClass="toolbar-btn, accent-btn" text="Export" />
+                <Separator orientation="VERTICAL" />
+                <Button styleClass="toolbar-btn" text="Undo" />
+                <Button styleClass="toolbar-btn" text="Redo" />
+                <Button styleClass="toolbar-btn" text="Reset Changes" />
+                <Separator orientation="VERTICAL" />
+                <Button styleClass="toolbar-btn" text="Search" />
+            </ToolBar>
+
+            <HBox alignment="CENTER_LEFT" spacing="10.0" styleClass="filter-bar">
+                <padding>
+                    <Insets bottom="8.0" left="12.0" right="12.0" top="8.0" />
+                </padding>
+                <Label styleClass="field-label" text="Search:" />
+                <TextField fx:id="searchField" prefWidth="260.0" promptText="Model ID, handling ID, or vehicle name..." styleClass="search-input" />
+                <Label styleClass="field-label" text="Category:" />
+                <ComboBox fx:id="categoryFilterBox" prefWidth="160.0" promptText="All Categories" styleClass="filter-combo" />
+                <Region HBox.hgrow="ALWAYS" />
+                <Label styleClass="hint-label" text="Handling Data Preview" />
+            </HBox>
+        </VBox>
+    </top>
+
+    <!-- Center: Spreadsheet TableView -->
+    <center>
+        <VBox styleClass="grid-container" VBox.vgrow="ALWAYS">
+            <padding>
+                <Insets bottom="8.0" left="12.0" right="12.0" top="8.0" />
+            </padding>
+            <TableView fx:id="handlingTableView" styleClass="handling-table" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colModelId" prefWidth="85.0" text="Model ID" />
+                    <TableColumn fx:id="colHandlingId" prefWidth="140.0" text="Handling ID" />
+                    <TableColumn fx:id="colVehicle" prefWidth="160.0" text="Vehicle" />
+                    <TableColumn fx:id="colCategory" prefWidth="180.0" text="Category" />
+                    <TableColumn fx:id="colMass" prefWidth="110.0" text="Mass" />
+                    <TableColumn fx:id="colTurnMass" prefWidth="110.0" text="Turn Mass" />
+                    <TableColumn fx:id="colDragMult" prefWidth="110.0" text="Drag Mult" />
+                    <TableColumn fx:id="colTractionMult" prefWidth="120.0" text="Traction Mult" />
+                    <TableColumn fx:id="colMaxVelocity" prefWidth="120.0" text="Max Velocity" />
+               <TableColumn fx:id="colAction" maxWidth="-Infinity" minWidth="120.0" prefWidth="120.0" text="Action" />
+                </columns>
+                <placeholder>
+                    <Label styleClass="empty-placeholder" text="No handling.cfg loaded. Use Open to load a file." />
+                </placeholder>
+            </TableView>
+        </VBox>
+    </center>
+
+    <!-- Bottom: Status Bar -->
+    <bottom>
+        <HBox alignment="CENTER_LEFT" spacing="16.0" styleClass="status-bar">
+            <padding>
+                <Insets bottom="6.0" left="12.0" right="12.0" top="6.0" />
+            </padding>
+            <Label fx:id="fileStatusLabel" styleClass="status-text" text="File: None" />
+            <Separator orientation="VERTICAL" />
+            <Label fx:id="vehicleCountLabel" styleClass="status-text" text="Vehicles: 0" />
+            <Separator orientation="VERTICAL" />
+            <Label fx:id="modifiedCountLabel" styleClass="status-text" text="Modified: 0" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Label fx:id="validationStatusLabel" styleClass="status-text" text="Status: Ready" />
+        </HBox>
+    </bottom>
+
+</BorderPane>

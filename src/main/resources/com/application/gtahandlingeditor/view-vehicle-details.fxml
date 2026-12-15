@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<ScrollPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.application.gtahandlingeditor.controller.VehicleEditController"
+            fitToWidth="true" fitToHeight="true"
+            prefWidth="900" prefHeight="700">
+
+    <VBox spacing="16" style="-fx-padding: 20;">
+
+        <!-- ================= HEADER ================= -->
+        <HBox spacing="12" alignment="CENTER_LEFT">
+            <Label fx:id="titleLabel" text="Vehicle" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+            <Label fx:id="modelIdLabel" text="" style="-fx-font-size: 14px; -fx-text-fill: #666;"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label fx:id="statusLabel" text="" style="-fx-text-fill: #2a7;"/>
+        </HBox>
+
+        <Separator/>
+
+        <!-- ================= IDENTITY ================= -->
+        <TitledPane text="Identity" expanded="true">
+            <GridPane hgap="10" vgap="8">
+                <columnConstraints>
+                    <ColumnConstraints prefWidth="160"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                    <ColumnConstraints prefWidth="160"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                </columnConstraints>
+                <padding><Insets top="8" right="8" bottom="8" left="8"/></padding>
+
+                <Label text="Handling ID:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="handlingIdField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Vehicle:" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+                <TextField fx:id="vehicleField" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+                <Label text="Category:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="categoryField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Model ID:" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+                <TextField fx:id="modelIdField" GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+            </GridPane>
+        </TitledPane>
+
+        <!-- ================= PERFORMANCE ================= -->
+        <TitledPane text="Performance" expanded="true">
+            <GridPane hgap="10" vgap="8">
+                <columnConstraints>
+                    <ColumnConstraints prefWidth="160"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                    <ColumnConstraints prefWidth="160"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                </columnConstraints>
+                <padding><Insets top="8" right="8" bottom="8" left="8"/></padding>
+
+                <Label text="Mass:"              GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="massField"     GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Turn Mass:"         GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+                <TextField fx:id="turnMassField" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+                <Label text="Drag Multiplier:"   GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="dragMultField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Traction Multiplier:" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+                <TextField fx:id="tractionMultField" GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+
+                <Label text="Max Velocity:"      GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <TextField fx:id="maxVelocityField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                <Label text="Traction Loss:"     GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+                <TextField fx:id="tractionLossField" GridPane.rowIndex="2" GridPane.columnIndex="3"/>
+
+                <Label text="Traction Bias:"     GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                <TextField fx:id="tractionBiasField" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                <Label text="Percent Submerged:" GridPane.rowIndex="3" GridPane.columnIndex="2"/>
+                <TextField fx:id="percentSubmergedField" GridPane.rowIndex="3" GridPane.columnIndex="3"/>
+            </GridPane>
+        </TitledPane>
+
+        <!-- ================= CENTRE OF MASS ================= -->
+        <TitledPane text="Centre of Mass" expanded="true">
+            <GridPane hgap="10" vgap="8">
+                <columnConstraints>
+                    <ColumnConstraints prefWidth="160"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                    <ColumnConstraints prefWidth="160"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                </columnConstraints>
+                <padding><Insets top="8" right="8" bottom="8" left="8"/></padding>
+
+                <Label text="X:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="comXField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Y:" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+                <TextField fx:id="comYField" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+                <Label text="Z:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="comZField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+            </GridPane>
+        </TitledPane>
+
+        <!-- ================= TRANSMISSION ================= -->
+        <TitledPane text="Transmission" expanded="true">
+            <GridPane hgap="10" vgap="8">
+                <columnConstraints>
+                    <ColumnConstraints prefWidth="160"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                    <ColumnConstraints prefWidth="160"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                </columnConstraints>
+                <padding><Insets top="8" right="8" bottom="8" left="8"/></padding>
+
+                <Label text="Number of Gears:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="numberOfGearsField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Engine Acceleration:" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+                <TextField fx:id="engineAccelerationField" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+                <Label text="Engine Inertia:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="engineInertiaField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Drive Type:" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+                <ComboBox fx:id="driveTypeCombo" maxWidth="Infinity" GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+
+                <Label text="Engine Type:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="engineTypeCombo" maxWidth="Infinity" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+            </GridPane>
+        </TitledPane>
+
+        <!-- ================= BRAKES & STEERING ================= -->
+        <TitledPane text="Brakes &amp; Steering" expanded="true">
+            <GridPane hgap="10" vgap="8">
+                <columnConstraints>
+                    <ColumnConstraints prefWidth="160"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                    <ColumnConstraints prefWidth="160"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                </columnConstraints>
+                <padding><Insets top="8" right="8" bottom="8" left="8"/></padding>
+
+                <Label text="Brake Deceleration:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="brakeDecelerationField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Brake Bias:" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+                <TextField fx:id="brakeBiasField" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+                <Label text="ABS:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <CheckBox fx:id="absCheck" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Steering Lock:" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+                <TextField fx:id="steeringLockField" GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+            </GridPane>
+        </TitledPane>
+
+        <!-- ================= SUSPENSION ================= -->
+        <TitledPane text="Suspension" expanded="false">
+            <GridPane hgap="10" vgap="8">
+                <columnConstraints>
+                    <ColumnConstraints prefWidth="180"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                    <ColumnConstraints prefWidth="180"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                </columnConstraints>
+                <padding><Insets top="8" right="8" bottom="8" left="8"/></padding>
+
+                <Label text="Force Level:"        GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="suspForceField"  GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Damping Level:"      GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+                <TextField fx:id="suspDampField"   GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+                <Label text="High-Speed Damping:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="suspHighSpdField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Upper Limit:"        GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+                <TextField fx:id="suspUpperField"  GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+
+                <Label text="Lower Limit:"        GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <TextField fx:id="suspLowerField"  GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                <Label text="Bias:"               GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+                <TextField fx:id="suspBiasField"   GridPane.rowIndex="2" GridPane.columnIndex="3"/>
+
+                <Label text="Anti-Dive:"          GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                <TextField fx:id="suspAntiDiveField" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+            </GridPane>
+        </TitledPane>
+
+        <!-- ================= MISC ================= -->
+        <TitledPane text="Miscellaneous" expanded="false">
+            <GridPane hgap="10" vgap="8">
+                <columnConstraints>
+                    <ColumnConstraints prefWidth="180"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                    <ColumnConstraints prefWidth="180"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                </columnConstraints>
+                <padding><Insets top="8" right="8" bottom="8" left="8"/></padding>
+
+                <Label text="Seat Offset Distance:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="seatOffsetField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Collision Damage Mult:" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+                <TextField fx:id="collisionDmgField" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+                <Label text="Monetary Value:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="monetaryValueField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+            </GridPane>
+        </TitledPane>
+
+        <!-- ================= FLAGS & LIGHTS ================= -->
+        <TitledPane text="Flags &amp; Lights" expanded="false">
+            <GridPane hgap="10" vgap="8">
+                <columnConstraints>
+                    <ColumnConstraints prefWidth="180"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                    <ColumnConstraints prefWidth="180"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                </columnConstraints>
+                <padding><Insets top="8" right="8" bottom="8" left="8"/></padding>
+
+                <Label text="Model Flags (hex):" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="modelFlagsField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Handling Flags (hex):" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+                <TextField fx:id="handlingFlagsField" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+                <Label text="Front Lights:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="frontLightsField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Rear Lights:" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+                <TextField fx:id="rearLightsField" GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+
+                <Label text="Animation Group:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <TextField fx:id="animGroupField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+            </GridPane>
+        </TitledPane>
+
+        <Separator/>
+
+        <!-- ================= BUTTONS ================= -->
+        <HBox spacing="10" alignment="CENTER_RIGHT">
+            <Button text="Revert" onAction="#handleRevert"/>
+            <Button text="Apply"  onAction="#handleApply" defaultButton="true"/>
+            <Button text="Close"  onAction="#handleClose" cancelButton="true"/>
+        </HBox>
+
+    </VBox>
+</ScrollPane>

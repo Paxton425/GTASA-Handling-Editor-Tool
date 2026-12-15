@@ -1,0 +1,786 @@
+2026-12-07 00:53:39 [JavaFX Application Thread] ERROR com.application.gtahandlingeditor.controller.MainController - Error Opening File
+java.lang.IllegalArgumentException: At least one extension must be defined
+	at javafx.graphics/javafx.stage.FileChooser$ExtensionFilter.validateArgs(FileChooser.java:168) ~[javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/javafx.stage.FileChooser$ExtensionFilter.<init>(FileChooser.java:133) ~[javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/javafx.stage.FileChooser$ExtensionFilter.<init>(FileChooser.java:114) ~[javafx-graphics-21.0.6-win.jar:?]
+	at com.application.gtahandlingeditor/com.application.gtahandlingeditor.controller.MainController.handleOpenFile(MainController.java:34) [classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72) [?:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270) [javafx-base-21.0.6-win.jar:?]
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84) [javafx-fxml-21.0.6-win.jar:?]
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1853) [javafx-fxml-21.0.6-win.jar:?]
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1726) [javafx-fxml-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198) [javafx-base-21.0.6-win.jar:?]
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8875) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203) [javafx-controls-21.0.6-win.jar:?]
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:207) [javafx-controls-21.0.6-win.jar:?]
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274) [javafx-controls-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198) [javafx-base-21.0.6-win.jar:?]
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3984) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1890) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2708) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301) [javafx-graphics-21.0.6-win.jar:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:138) [?:?]
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:551) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:937) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185) [javafx-graphics-21.0.6-win.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
+2026-12-07 00:57:09 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:14:57 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Name: , Id: IntegerProperty [value: 0], Category
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: LANDSTAL, ModelId: 0, Vehicle: LANDSTAL, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BRAVURA, ModelId: 0, Vehicle: BRAVURA, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BUFFALO, ModelId: 0, Vehicle: BUFFALO, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: LINERUN, ModelId: 0, Vehicle: LINERUN, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: PEREN, ModelId: 0, Vehicle: PEREN, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SENTINEL, ModelId: 0, Vehicle: SENTINEL, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: DUMPER, ModelId: 0, Vehicle: DUMPER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: FIRETRUK, ModelId: 0, Vehicle: FIRETRUK, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: TRASH, ModelId: 0, Vehicle: TRASH, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: STRETCH, ModelId: 0, Vehicle: STRETCH, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: MANANA, ModelId: 0, Vehicle: MANANA, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: INFERNUS, ModelId: 0, Vehicle: INFERNUS, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: VOODOO, ModelId: 0, Vehicle: VOODOO, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: PONY, ModelId: 0, Vehicle: PONY, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: MULE, ModelId: 0, Vehicle: MULE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: CHEETAH, ModelId: 0, Vehicle: CHEETAH, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: AMBULAN, ModelId: 0, Vehicle: AMBULAN, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: MOONBEAM, ModelId: 0, Vehicle: MOONBEAM, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: ESPERANT, ModelId: 0, Vehicle: ESPERANT, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: TAXI, ModelId: 0, Vehicle: TAXI, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: WASHING, ModelId: 0, Vehicle: WASHING, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BOBCAT, ModelId: 0, Vehicle: BOBCAT, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: MRWHOOP, ModelId: 0, Vehicle: MRWHOOP, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BFINJECT, ModelId: 0, Vehicle: BFINJECT, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: PREMIER, ModelId: 0, Vehicle: PREMIER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: ENFORCER, ModelId: 0, Vehicle: ENFORCER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SECURICA, ModelId: 0, Vehicle: SECURICA, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BANSHEE, ModelId: 0, Vehicle: BANSHEE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BUS, ModelId: 0, Vehicle: BUS, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: RHINO, ModelId: 0, Vehicle: RHINO, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BARRACKS, ModelId: 0, Vehicle: BARRACKS, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: HOTKNIFE, ModelId: 0, Vehicle: HOTKNIFE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: ARTICT1, ModelId: 0, Vehicle: ARTICT1, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: PREVION, ModelId: 0, Vehicle: PREVION, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: COACH, ModelId: 0, Vehicle: COACH, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: CABBIE, ModelId: 0, Vehicle: CABBIE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: STALLION, ModelId: 0, Vehicle: STALLION, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: RUMPO, ModelId: 0, Vehicle: RUMPO, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: RCBANDIT, ModelId: 0, Vehicle: RCBANDIT, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: ROMERO, ModelId: 0, Vehicle: ROMERO, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: PACKER, ModelId: 0, Vehicle: PACKER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: MONSTER, ModelId: 0, Vehicle: MONSTER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: ADMIRAL, ModelId: 0, Vehicle: ADMIRAL, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: TRAM, ModelId: 0, Vehicle: TRAM, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: AIRTRAIN, ModelId: 0, Vehicle: AIRTRAIN, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: ARTICT2, ModelId: 0, Vehicle: ARTICT2, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: TURISMO, ModelId: 0, Vehicle: TURISMO, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: FLATBED, ModelId: 0, Vehicle: FLATBED, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: YANKEE, ModelId: 0, Vehicle: YANKEE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: GOLFCART, ModelId: 0, Vehicle: GOLFCART, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SOLAIR, ModelId: 0, Vehicle: SOLAIR, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: TOPFUN, ModelId: 0, Vehicle: TOPFUN, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: GLENDALE, ModelId: 0, Vehicle: GLENDALE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: OCEANIC, ModelId: 0, Vehicle: OCEANIC, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: PATRIOT, ModelId: 0, Vehicle: PATRIOT, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: HERMES, ModelId: 0, Vehicle: HERMES, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SABRE, ModelId: 0, Vehicle: SABRE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: ZR350, ModelId: 0, Vehicle: ZR350, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: WALTON, ModelId: 0, Vehicle: WALTON, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: REGINA, ModelId: 0, Vehicle: REGINA, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: COMET, ModelId: 0, Vehicle: COMET, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BURRITO, ModelId: 0, Vehicle: BURRITO, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: CAMPER, ModelId: 0, Vehicle: CAMPER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BAGGAGE, ModelId: 0, Vehicle: BAGGAGE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: DOZER, ModelId: 0, Vehicle: DOZER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: RANCHER, ModelId: 0, Vehicle: RANCHER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: FBIRANCH, ModelId: 0, Vehicle: FBIRANCH, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: VIRGO, ModelId: 0, Vehicle: VIRGO, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: GREENWOO, ModelId: 0, Vehicle: GREENWOO, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: HOTRING, ModelId: 0, Vehicle: HOTRING, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SANDKING, ModelId: 0, Vehicle: SANDKING, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BLISTAC, ModelId: 0, Vehicle: BLISTAC, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BOXVILLE, ModelId: 0, Vehicle: BOXVILLE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BENSON, ModelId: 0, Vehicle: BENSON, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: MESA, ModelId: 0, Vehicle: MESA, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BLOODRA, ModelId: 0, Vehicle: BLOODRA, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BLOODRB, ModelId: 0, Vehicle: BLOODRB, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SUPERGT, ModelId: 0, Vehicle: SUPERGT, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: ELEGANT, ModelId: 0, Vehicle: ELEGANT, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: JOURNEY, ModelId: 0, Vehicle: JOURNEY, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: PETROL, ModelId: 0, Vehicle: PETROL, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: RDTRAIN, ModelId: 0, Vehicle: RDTRAIN, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: NEBULA, ModelId: 0, Vehicle: NEBULA, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: MAJESTIC, ModelId: 0, Vehicle: MAJESTIC, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BUCCANEE, ModelId: 0, Vehicle: BUCCANEE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: CEMENT, ModelId: 0, Vehicle: CEMENT, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: TOWTRUCK, ModelId: 0, Vehicle: TOWTRUCK, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: FORTUNE, ModelId: 0, Vehicle: FORTUNE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: CADRONA, ModelId: 0, Vehicle: CADRONA, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: FBITRUCK, ModelId: 0, Vehicle: FBITRUCK, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: WILLARD, ModelId: 0, Vehicle: WILLARD, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: FORKLIFT, ModelId: 0, Vehicle: FORKLIFT, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: TRACTOR, ModelId: 0, Vehicle: TRACTOR, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: COMBINE, ModelId: 0, Vehicle: COMBINE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: FELTZER, ModelId: 0, Vehicle: FELTZER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: REMINGTN, ModelId: 0, Vehicle: REMINGTN, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SLAMVAN, ModelId: 0, Vehicle: SLAMVAN, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BLADE, ModelId: 0, Vehicle: BLADE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: FREIGHT, ModelId: 0, Vehicle: FREIGHT, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: STREAK, ModelId: 0, Vehicle: STREAK, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: VINCENT, ModelId: 0, Vehicle: VINCENT, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BULLET, ModelId: 0, Vehicle: BULLET, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: CLOVER, ModelId: 0, Vehicle: CLOVER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SADLER, ModelId: 0, Vehicle: SADLER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: RANGER, ModelId: 0, Vehicle: RANGER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: HUSTLER, ModelId: 0, Vehicle: HUSTLER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: INTRUDER, ModelId: 0, Vehicle: INTRUDER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: PRIMO, ModelId: 0, Vehicle: PRIMO, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: TAMPA, ModelId: 0, Vehicle: TAMPA, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SUNRISE, ModelId: 0, Vehicle: SUNRISE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: MERIT, ModelId: 0, Vehicle: MERIT, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: UTILITY, ModelId: 0, Vehicle: UTILITY, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: YOSEMITE, ModelId: 0, Vehicle: YOSEMITE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: WINDSOR, ModelId: 0, Vehicle: WINDSOR, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: MTRUCK_A, ModelId: 0, Vehicle: MTRUCK_A, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: MTRUCK_B, ModelId: 0, Vehicle: MTRUCK_B, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: URANUS, ModelId: 0, Vehicle: URANUS, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: JESTER, ModelId: 0, Vehicle: JESTER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SULTAN, ModelId: 0, Vehicle: SULTAN, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: STRATUM, ModelId: 0, Vehicle: STRATUM, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: ELEGY, ModelId: 0, Vehicle: ELEGY, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: RCTIGER, ModelId: 0, Vehicle: RCTIGER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: FLASH, ModelId: 0, Vehicle: FLASH, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: TAHOMA, ModelId: 0, Vehicle: TAHOMA, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SAVANNA, ModelId: 0, Vehicle: SAVANNA, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BANDITO, ModelId: 0, Vehicle: BANDITO, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: FREIFLAT, ModelId: 0, Vehicle: FREIFLAT, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: CSTREAK, ModelId: 0, Vehicle: CSTREAK, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: KART, ModelId: 0, Vehicle: KART, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: MOWER, ModelId: 0, Vehicle: MOWER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: DUNE, ModelId: 0, Vehicle: DUNE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SWEEPER, ModelId: 0, Vehicle: SWEEPER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BROADWAY, ModelId: 0, Vehicle: BROADWAY, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: TORNADO, ModelId: 0, Vehicle: TORNADO, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: DFT30, ModelId: 0, Vehicle: DFT30, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: HUNTLEY, ModelId: 0, Vehicle: HUNTLEY, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: STAFFORD, ModelId: 0, Vehicle: STAFFORD, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: NEWSVAN, ModelId: 0, Vehicle: NEWSVAN, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: TUG, ModelId: 0, Vehicle: TUG, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: PETROTR, ModelId: 0, Vehicle: PETROTR, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: EMPEROR, ModelId: 0, Vehicle: EMPEROR, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: FLOAT, ModelId: 0, Vehicle: FLOAT, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: EUROS, ModelId: 0, Vehicle: EUROS, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: HOTDOG, ModelId: 0, Vehicle: HOTDOG, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: CLUB, ModelId: 0, Vehicle: CLUB, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: ARTICT3, ModelId: 0, Vehicle: ARTICT3, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: RCCAM, ModelId: 0, Vehicle: RCCAM, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: POLICE_LA, ModelId: 0, Vehicle: POLICE_LA, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: POLICE_SF, ModelId: 0, Vehicle: POLICE_SF, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: POLICE_VG, ModelId: 0, Vehicle: POLICE_VG, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: POLRANGER, ModelId: 0, Vehicle: POLRANGER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: PICADOR, ModelId: 0, Vehicle: PICADOR, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SWATVAN, ModelId: 0, Vehicle: SWATVAN, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: ALPHA, ModelId: 0, Vehicle: ALPHA, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: PHOENIX, ModelId: 0, Vehicle: PHOENIX, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BAGBOXA, ModelId: 0, Vehicle: BAGBOXA, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BAGBOXB, ModelId: 0, Vehicle: BAGBOXB, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: STAIRS, ModelId: 0, Vehicle: STAIRS, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BOXBURG, ModelId: 0, Vehicle: BOXBURG, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: FARM_TR1, ModelId: 0, Vehicle: FARM_TR1, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: UTIL_TR1, ModelId: 0, Vehicle: UTIL_TR1, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: ROLLER, ModelId: 0, Vehicle: ROLLER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BIKE, ModelId: 0, Vehicle: BIKE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: MOPED, ModelId: 0, Vehicle: MOPED, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: DIRTBIKE, ModelId: 0, Vehicle: DIRTBIKE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: FCR900, ModelId: 0, Vehicle: FCR900, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: NRG500, ModelId: 0, Vehicle: NRG500, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: HPV1000, ModelId: 0, Vehicle: HPV1000, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BF400, ModelId: 0, Vehicle: BF400, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: WAYFARER, ModelId: 0, Vehicle: WAYFARER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: QUADBIKE, ModelId: 0, Vehicle: QUADBIKE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BMX, ModelId: 0, Vehicle: BMX, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: CHOPPERB, ModelId: 0, Vehicle: CHOPPERB, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: MTB, ModelId: 0, Vehicle: MTB, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: FREEWAY, ModelId: 0, Vehicle: FREEWAY, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: PREDATOR, ModelId: 0, Vehicle: PREDATOR, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SPEEDER, ModelId: 0, Vehicle: SPEEDER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: REEFER, ModelId: 0, Vehicle: REEFER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: RIO, ModelId: 0, Vehicle: RIO, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SQUALO, ModelId: 0, Vehicle: SQUALO, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: TROPIC, ModelId: 0, Vehicle: TROPIC, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: COASTGRD, ModelId: 0, Vehicle: COASTGRD, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: DINGHY, ModelId: 0, Vehicle: DINGHY, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: MARQUIS, ModelId: 0, Vehicle: MARQUIS, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: CUPBOAT, ModelId: 0, Vehicle: CUPBOAT, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: LAUNCH, ModelId: 0, Vehicle: LAUNCH, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SEAPLANE, ModelId: 0, Vehicle: SEAPLANE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: VORTEX, ModelId: 0, Vehicle: VORTEX, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: RUSTLER, ModelId: 0, Vehicle: RUSTLER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: BEAGLE, ModelId: 0, Vehicle: BEAGLE, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: CROPDUST, ModelId: 0, Vehicle: CROPDUST, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: STUNT, ModelId: 0, Vehicle: STUNT, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SHAMAL, ModelId: 0, Vehicle: SHAMAL, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: HYDRA, ModelId: 0, Vehicle: HYDRA, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: NEVADA, ModelId: 0, Vehicle: NEVADA, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: AT400, ModelId: 0, Vehicle: AT400, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: ANDROM, ModelId: 0, Vehicle: ANDROM, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: DODO, ModelId: 0, Vehicle: DODO, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SPARROW, ModelId: 0, Vehicle: SPARROW, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: SEASPAR, ModelId: 0, Vehicle: SEASPAR, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: MAVERICK, ModelId: 0, Vehicle: MAVERICK, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: COASTMAV, ModelId: 0, Vehicle: COASTMAV, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: POLMAV, ModelId: 0, Vehicle: POLMAV, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: HUNTER, ModelId: 0, Vehicle: HUNTER, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: LEVIATHN, ModelId: 0, Vehicle: LEVIATHN, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: CARGOBOB, ModelId: 0, Vehicle: CARGOBOB, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: RAINDANC, ModelId: 0, Vehicle: RAINDANC, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: RCBARON, ModelId: 0, Vehicle: RCBARON, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: RCGOBLIN, ModelId: 0, Vehicle: RCGOBLIN, Category: 
+2026-12-07 14:23:23 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - HandlingId: RCRAIDER, ModelId: 0, Vehicle: RCRAIDER, Category: 
+2026-12-07 14:52:37 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-07 14:52:37 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-07 15:01:16 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-07 15:01:16 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-07 15:49:42 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-07 15:49:42 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-07 17:17:23 [JavaFX Application Thread] ERROR com.application.gtahandlingeditor.controller.MainController - Error Getting Metadata
+java.io.IOException: Resource not found on classpath: ../../metadata/vehicles.json
+	at com.application.gtahandlingeditor/com.application.gtahandlingeditor.data.VehicleDatabaseLoader.loadFromDefault(VehicleDatabaseLoader.java:21) ~[classes/:?]
+	at com.application.gtahandlingeditor/com.application.gtahandlingeditor.controller.MainController.loadMetadata(MainController.java:92) [classes/:?]
+	at com.application.gtahandlingeditor/com.application.gtahandlingeditor.controller.MainController.initialize(MainController.java:61) [classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72) [?:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270) [javafx-base-21.0.6-win.jar:?]
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84) [javafx-fxml-21.0.6-win.jar:?]
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2688) [javafx-fxml-21.0.6-win.jar:?]
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2563) [javafx-fxml-21.0.6-win.jar:?]
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2531) [javafx-fxml-21.0.6-win.jar:?]
+	at com.application.gtahandlingeditor/com.application.gtahandlingeditor.GTAHApplication.start(GTAHApplication.java:15) [classes/:?]
+	at javafx.graphics/com.sun.javafx.application.LauncherImpl.lambda$launchApplication1$9(LauncherImpl.java:839) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runAndWait$12(PlatformImpl.java:483) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:456) [javafx-graphics-21.0.6-win.jar:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:138) [?:?]
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:455) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:95) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185) [javafx-graphics-21.0.6-win.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
+2026-12-07 17:29:38 [JavaFX Application Thread] ERROR com.application.gtahandlingeditor.controller.MainController - Error Getting Metadata
+java.io.IOException: Resource not found on classpath: ../../../metadata/vehicles.json
+	at com.application.gtahandlingeditor/com.application.gtahandlingeditor.data.VehicleDatabaseLoader.loadFromDefault(VehicleDatabaseLoader.java:21) ~[classes/:?]
+	at com.application.gtahandlingeditor/com.application.gtahandlingeditor.controller.MainController.loadMetadata(MainController.java:92) [classes/:?]
+	at com.application.gtahandlingeditor/com.application.gtahandlingeditor.controller.MainController.initialize(MainController.java:61) [classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72) [?:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270) [javafx-base-21.0.6-win.jar:?]
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84) [javafx-fxml-21.0.6-win.jar:?]
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2688) [javafx-fxml-21.0.6-win.jar:?]
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2563) [javafx-fxml-21.0.6-win.jar:?]
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2531) [javafx-fxml-21.0.6-win.jar:?]
+	at com.application.gtahandlingeditor/com.application.gtahandlingeditor.GTAHApplication.start(GTAHApplication.java:15) [classes/:?]
+	at javafx.graphics/com.sun.javafx.application.LauncherImpl.lambda$launchApplication1$9(LauncherImpl.java:839) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runAndWait$12(PlatformImpl.java:483) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:456) [javafx-graphics-21.0.6-win.jar:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:138) [?:?]
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:455) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:95) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185) [javafx-graphics-21.0.6-win.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
+2026-12-07 17:30:47 [JavaFX Application Thread] ERROR com.application.gtahandlingeditor.controller.MainController - Error Getting Metadata
+com.fasterxml.jackson.databind.exc.InvalidDefinitionException: Failed to call `setAccess()` on Constructor 'com.application.gtahandlingeditor.model.VehicleDatabase' (of class `com.application.gtahandlingeditor.model.VehicleDatabase`) due to `java.lang.reflect.InaccessibleObjectException`, problem: Unable to make public com.application.gtahandlingeditor.model.VehicleDatabase(java.lang.String,java.lang.String,java.lang.String,java.util.List) accessible: module com.application.gtahandlingeditor does not "exports com.application.gtahandlingeditor.model" to module com.fasterxml.jackson.databind
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 1]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.exc.InvalidDefinitionException.from(InvalidDefinitionException.java:62) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.BeanDeserializerFactory.buildBeanDeserializer(BeanDeserializerFactory.java:270) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.BeanDeserializerFactory.createBeanDeserializer(BeanDeserializerFactory.java:152) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.DeserializerCache._createDeserializer2(DeserializerCache.java:472) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.DeserializerCache._createDeserializer(DeserializerCache.java:416) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.DeserializerCache._createAndCache2(DeserializerCache.java:318) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.DeserializerCache._createAndCacheValueDeserializer(DeserializerCache.java:285) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.DeserializerCache.findValueDeserializer(DeserializerCache.java:175) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.DeserializationContext.findRootValueDeserializer(DeserializationContext.java:681) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.ObjectMapper._findRootDeserializer(ObjectMapper.java:5183) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:5053) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3991) ~[jackson-databind-2.23.0.jar:?]
+	at com.application.gtahandlingeditor/com.application.gtahandlingeditor.data.VehicleDatabaseLoader.loadFromDefault(VehicleDatabaseLoader.java:23) ~[classes/:?]
+	at com.application.gtahandlingeditor/com.application.gtahandlingeditor.controller.MainController.loadMetadata(MainController.java:92) [classes/:?]
+	at com.application.gtahandlingeditor/com.application.gtahandlingeditor.controller.MainController.initialize(MainController.java:61) [classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72) [?:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270) [javafx-base-21.0.6-win.jar:?]
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84) [javafx-fxml-21.0.6-win.jar:?]
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2688) [javafx-fxml-21.0.6-win.jar:?]
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2563) [javafx-fxml-21.0.6-win.jar:?]
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2531) [javafx-fxml-21.0.6-win.jar:?]
+	at com.application.gtahandlingeditor/com.application.gtahandlingeditor.GTAHApplication.start(GTAHApplication.java:15) [classes/:?]
+	at javafx.graphics/com.sun.javafx.application.LauncherImpl.lambda$launchApplication1$9(LauncherImpl.java:839) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runAndWait$12(PlatformImpl.java:483) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:456) [javafx-graphics-21.0.6-win.jar:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:138) [?:?]
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:455) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:95) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185) [javafx-graphics-21.0.6-win.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
+Caused by: java.lang.IllegalArgumentException: Failed to call `setAccess()` on Constructor 'com.application.gtahandlingeditor.model.VehicleDatabase' (of class `com.application.gtahandlingeditor.model.VehicleDatabase`) due to `java.lang.reflect.InaccessibleObjectException`, problem: Unable to make public com.application.gtahandlingeditor.model.VehicleDatabase(java.lang.String,java.lang.String,java.lang.String,java.util.List) accessible: module com.application.gtahandlingeditor does not "exports com.application.gtahandlingeditor.model" to module com.fasterxml.jackson.databind
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.util.ClassUtil.checkAndFixAccess(ClassUtil.java:1063) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.impl.CreatorCollector._fixAccess(CreatorCollector.java:277) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.impl.CreatorCollector.verifyNonDup(CreatorCollector.java:353) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.impl.CreatorCollector.addPropertyCreator(CreatorCollector.java:177) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.BasicDeserializerFactory._addSelectedPropertiesBasedCreator(BasicDeserializerFactory.java:542) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.BasicDeserializerFactory._constructDefaultValueInstantiator(BasicDeserializerFactory.java:259) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.BasicDeserializerFactory.findValueInstantiator(BasicDeserializerFactory.java:209) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.BeanDeserializerFactory.buildBeanDeserializer(BeanDeserializerFactory.java:263) ~[jackson-databind-2.23.0.jar:?]
+	... 33 more
+Caused by: java.lang.reflect.InaccessibleObjectException: Unable to make public com.application.gtahandlingeditor.model.VehicleDatabase(java.lang.String,java.lang.String,java.lang.String,java.util.List) accessible: module com.application.gtahandlingeditor does not "exports com.application.gtahandlingeditor.model" to module com.fasterxml.jackson.databind
+	at java.base/java.lang.reflect.AccessibleObject.throwInaccessibleObjectException(AccessibleObject.java:353) ~[?:?]
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:329) ~[?:?]
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:277) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.checkCanSetAccessible(Constructor.java:192) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.setAccessible(Constructor.java:185) ~[?:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.util.ClassUtil.checkAndFixAccess(ClassUtil.java:1050) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.impl.CreatorCollector._fixAccess(CreatorCollector.java:277) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.impl.CreatorCollector.verifyNonDup(CreatorCollector.java:353) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.impl.CreatorCollector.addPropertyCreator(CreatorCollector.java:177) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.BasicDeserializerFactory._addSelectedPropertiesBasedCreator(BasicDeserializerFactory.java:542) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.BasicDeserializerFactory._constructDefaultValueInstantiator(BasicDeserializerFactory.java:259) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.BasicDeserializerFactory.findValueInstantiator(BasicDeserializerFactory.java:209) ~[jackson-databind-2.23.0.jar:?]
+	at com.fasterxml.jackson.databind@2.23.0/com.fasterxml.jackson.databind.deser.BeanDeserializerFactory.buildBeanDeserializer(BeanDeserializerFactory.java:263) ~[jackson-databind-2.23.0.jar:?]
+	... 33 more
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Landstalker
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Bravura
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Buffalo
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Linerunner
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Perennial
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Sentinel
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Dumper
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Fire Truck
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Trashmaster
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Stretch
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Manana
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Infernus
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Voodoo
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Pony
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Mule
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Cheetah
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Ambulance
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Leviathan
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Moonbeam
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Esperanto
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Taxi
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Washington
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Bobcat
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Mr. Whoopee
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: BF Injection
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Hunter
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Premier
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Enforcer
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Securicar
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Banshee
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Bus
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Rhino
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Barracks
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Previon
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Coach
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Cabbie
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Stallion
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Rumpo
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: RC Bandit
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Romero
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Packer
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Admiral
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Pizza Boy
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Tram
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Turismo
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Yankee
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Caddy
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Berkley's RC Van
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: PCJ-600
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Faggio
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Freeway
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Glendale
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Oceanic
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Sanchez
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Sparrow
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Quadbike
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Hermes
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Sabre
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: ZR-350
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Walton
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: BMX
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Burrito
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Rancher
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: FBI Rancher
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Virgo
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Greenwood
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Hotring Racer
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Blista Compact
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Boxville
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Benson
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Mesa
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Super GT
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Elegant
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Bike
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Mountain Bike
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Beagle
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Stuntplane
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Roadtrain
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Nebula
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Majestic
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Buccaneer
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: FCR-900
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: NRG-500
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: HPV1000
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Towtruck
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Fortune
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Cadrona
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: FBI Truck
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Willard
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Forklift
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Tractor
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Feltzer
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Remington
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Slamvan
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Blade
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Vincent
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Bullet
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Clover
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Sadler
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Hustler
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Intruder
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Primo
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Tampa
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Sunrise
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Merit
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Utility Van
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Yosemite
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Windsor
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Uranus
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Jester
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Sultan
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Stratum
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Elegy
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Flash
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Tahoma
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Savanna
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Bandito
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Kart
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Mower
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Mower
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Dune
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Broadway
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Tornado
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: AT-400
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: DFT-30
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Huntley
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Stafford
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: BF-400
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Newsvan
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Tug
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Emperor
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Wayfarer
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Euros
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Hotdog
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Club
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Police Car (LS)
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Police Car (SF)
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Police Car (LV)
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Ranger
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Picador
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: S.W.A.T.
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Alpha
+2026-12-07 17:32:38 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Vehicle: Phoenix
+2026-12-07 17:33:32 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-07 17:33:32 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-07 17:55:21 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-07 17:55:21 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-13 22:51:15 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-13 22:51:16 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-13 23:55:14 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-13 23:55:14 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-13 23:55:36 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-13 23:55:36 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-14 00:11:25 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-14 00:11:25 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-14 00:20:42 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-14 00:20:42 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-14 00:47:46 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-14 00:47:47 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-14 00:50:18 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-14 00:50:18 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-14 00:50:52 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - View Item
+2026-12-14 00:50:56 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Edit Item
+2026-12-14 01:19:07 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-14 01:19:08 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-14 01:20:22 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - View Item 400
+2026-12-14 01:34:22 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-14 01:34:22 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-14 01:34:28 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Edit Item 400
+2026-12-14 01:36:54 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-14 01:36:54 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-14 01:36:56 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Edit Item 400
+2026-12-14 01:37:42 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-14 01:37:42 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-14 01:37:45 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Edit Item 400
+2026-12-14 02:37:52 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-14 02:37:52 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-14 02:38:18 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Exported 210 entries to C:\Users\phill\Documents\Other\GTA_SA_BACKUP\txd\handling.cfg
+2026-12-14 02:41:25 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - View Item 402
