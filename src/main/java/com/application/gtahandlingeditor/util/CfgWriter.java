@@ -2,41 +2,40 @@ package com.application.gtahandlingeditor.util;
 
 import com.application.gtahandlingeditor.model.HandlingData;
 
-import java.io.BufferedReader;
-import java.io.BufferedWriter;
 import java.io.IOException;
 import java.io.InputStream;
-import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
+import java.util.function.Function;
+import java.util.stream.Collectors;
 
 public class CfgWriter {
 
     /** Classpath location of the bundled template. */
     private static final String TEMPLATE_RESOURCE = "/template/handling.cfg";
 
-    /** Column legend line that ends the header zone (the last "; A   B   C ..." line). */
-    private static final String COLUMN_LEGEND_PREFIX = "; A ";
+    private static final String PH_TIMESTAMP      = "{{TIMESTAMP}}";
+    private static final String PH_CARS           = "{{CARS}}";
+    private static final String PH_BIKES          = "{{BIKES}}";
+    private static final String PH_BOATS          = "{{BOATS}}";
+    private static final String PH_PLANES         = "{{PLANES}}";
+    private static final String PH_HELICOPTERS    = "{{HELICOPTERS}}";
+    private static final String PH_BOAT_HANDLING  = "{{BOAT_HANDLING}}";
+    private static final String PH_BIKE_HANDLING  = "{{BIKE_HANDLING}}";
+    private static final String PH_PLANE_HANDLING = "{{PLANE_HANDLING}}";
 
-    private final List<String> headerLines;
-    private final List<String> boatBlock;
-    private final List<String> bikeBlock;
-    private final List<String> planeBlock;
+    private final String template;
 
-    private CfgWriter(List<String> headerLines,
-                      List<String> boatBlock,
-                      List<String> bikeBlock,
-                      List<String> planeBlock) {
-        this.headerLines = headerLines;
-        this.boatBlock = boatBlock;
-        this.bikeBlock = bikeBlock;
-        this.planeBlock = planeBlock;
+    private CfgWriter(String template) {
+        this.template = template;
     }
 
     /** Build from the bundled classpath template. Call once at startup. */
@@ -45,112 +44,115 @@ public class CfgWriter {
             if (is == null) {
                 throw new IOException("Template not found on classpath: " + TEMPLATE_RESOURCE);
             }
-            List<String> all = new ArrayList<>();
-            try (BufferedReader r = new BufferedReader(new InputStreamReader(is, StandardCharsets.UTF_8))) {
-                String line;
-                while ((line = r.readLine()) != null) {
-                    all.add(line);
-                }
-            }
-            return splitTemplate(all);
+            return new CfgWriter(new String(is.readAllBytes(), StandardCharsets.UTF_8));
         }
     }
 
     /**
-     * Splits the template into four zones:
-     *  - headerLines : everything up to and including the final "; A ..." legend line
-     *  - boatBlock   : lines whose first non-space char is '%'
-     *  - bikeBlock   : lines whose first non-space char is '!'
-     *  - planeBlock  : lines whose first non-space char is '$'
+     * Writes a fresh cfg to target.
      *
-     * Comment lines immediately preceding a block marker are attached to that block
-     * so their explanatory headers travel with the data.
+     * @param cars          every HandlingData row to emit (already bucketed or not — see
+     *                      {@link #sectionOf(HandlingData)}).
+     * @param specialLines  the verbatim '%', '!' and '$' rows for boats/bikes/planes,
+     *                      keyed by their leading marker char. Each list may be empty.
      */
-    private static CfgWriter splitTemplate(List<String> all) {
-        List<String> header = new ArrayList<>();
-        List<String> boat = new ArrayList<>();
-        List<String> bike = new ArrayList<>();
-        List<String> plane = new ArrayList<>();
+    public void write(Path target,
+                      List<HandlingData> cars,
+                      List<String> boatHandling,
+                      List<String> bikeHandling,
+                      List<String> planeHandling) throws IOException {
 
-        // --- Find the header boundary: last line that starts with the column legend prefix.
-        int headerEnd = -1;
-        for (int i = 0; i < all.size(); i++) {
-            if (all.get(i).startsWith(COLUMN_LEGEND_PREFIX)) {
-                headerEnd = i;
-            }
-        }
-        if (headerEnd < 0) {
-            // Fallback: header is everything before the first data-looking line
-            headerEnd = 0;
-            while (headerEnd < all.size()
-                    && (all.get(headerEnd).isBlank()
-                    || all.get(headerEnd).startsWith(";"))) {
-                headerEnd++;
-            }
-            headerEnd--; // last comment line
-        }
-        header.addAll(all.subList(0, headerEnd + 1));
+        // Bucket every row by section. Unknown rows go to CARS.
+        Map<String, List<HandlingData>> buckets = new LinkedHashMap<>();
+        buckets.put(PH_CARS,        new ArrayList<>());
+        buckets.put(PH_BIKES,       new ArrayList<>());
+        buckets.put(PH_BOATS,       new ArrayList<>());
+        buckets.put(PH_PLANES,      new ArrayList<>());
+        buckets.put(PH_HELICOPTERS, new ArrayList<>());
 
-        // --- Walk remaining lines, collecting blocks by marker.
-        // A small buffer of comment lines attaches to whichever block follows.
-        List<String> pendingComments = new ArrayList<>();
-        for (int i = headerEnd + 1; i < all.size(); i++) {
-            String line = all.get(i);
-            String trimmed = line.stripLeading();
-            char first = trimmed.isEmpty() ? ' ' : trimmed.charAt(0);
-
-            if (first == '%') {
-                boat.addAll(pendingComments); pendingComments.clear();
-                boat.add(line);
-            } else if (first == '!') {
-                bike.addAll(pendingComments); pendingComments.clear();
-                bike.add(line);
-            } else if (first == '$') {
-                plane.addAll(pendingComments); pendingComments.clear();
-                plane.add(line);
-            } else if (trimmed.startsWith(";") || trimmed.isEmpty()) {
-                pendingComments.add(line);
-            } else {
-                // Unexpected data line outside car block — ignore; shouldn't happen
-                // once the template is parsed correctly.
-                pendingComments.clear();
-            }
+        for (HandlingData h : cars) {
+            buckets.get(sectionOf(h)).add(h);
         }
 
-        return new CfgWriter(header, boat, bike, plane);
+        String out = template;
+
+        out = out.replace(PH_TIMESTAMP, LocalDateTime.now()
+                .format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss")));
+
+        for (Map.Entry<String, List<HandlingData>> e : buckets.entrySet()) {
+            String block = e.getValue().stream()
+                    .map(this::formatCarLine)
+                    .collect(Collectors.joining("\r\n"));
+            out = out.replace(e.getKey(), block);
+        }
+
+        out = out.replace(PH_BOAT_HANDLING,  joinLines(boatHandling));
+        out = out.replace(PH_BIKE_HANDLING,  joinLines(bikeHandling));
+        out = out.replace(PH_PLANE_HANDLING, joinLines(planeHandling));
+
+        // Fail loudly if the template still has any unresolved placeholder.
+        if (out.contains("{{") || out.contains("}}")) {
+            int at = out.indexOf("{{");
+            String snippet = out.substring(at, Math.min(out.length(), at + 40));
+            throw new IOException("Unresolved template placeholder near: " + snippet);
+        }
+
+        Files.writeString(target, out, StandardCharsets.UTF_8);
     }
 
-    /** Write a fresh cfg to target using current HandlingData list. */
+    /** Convenience overload for callers that only have the car rows. */
     public void write(Path target, List<HandlingData> cars) throws IOException {
-        try (BufferedWriter w = Files.newBufferedWriter(target, StandardCharsets.UTF_8)) {
-            final String NL = "\r\n";
+        write(target, cars, List.of(), List.of(), List.of());
+    }
 
-            // 1. Header with provenance spliced after "; Created"
-            boolean provenanceInjected = false;
-            for (String line : headerLines) {
-                w.write(line); w.write(NL);
-                if (!provenanceInjected && line.startsWith("; Created")) {
-                    w.write("; Updated At: " + LocalDateTime.now()
-                            .format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss")));
-                    w.write(NL);
-                    w.write("; Modified by: GTASA Handling Editor Tool");
-                    w.write(NL);
-                    provenanceInjected = true;
-                }
-            }
+    // ------------------------------------------------------------------
+    // Section bucketing
+    // ------------------------------------------------------------------
 
-            // 2. Regenerated car block
-            for (HandlingData car : cars) {
-                w.write(formatCarLine(car));
-                w.write(NL);
-            }
+    /**
+     * Maps a HandlingData row to one of the section placeholders.
+     *
+     * NOTE: this uses the HandlingData's own category/type info if available.
+     * If your HandlingData does not carry the vehicleType, adjust the predicate
+     * to match whatever field you do carry (e.g. categoryProperty()).
+     */
+    private String sectionOf(HandlingData h) {
+        String type = vehicleType(h);
+        if (type == null) type = "";
 
-            // 3. Verbatim non-car blocks (with their attached comment headers)
-            for (String line : boatBlock)  { w.write(line); w.write(NL); }
-            for (String line : bikeBlock)  { w.write(line); w.write(NL); }
-            for (String line : planeBlock) { w.write(line); w.write(NL); }
+        switch (type.toLowerCase(Locale.ROOT)) {
+            case "motorcycle":
+            case "bicycle":
+                return PH_BIKES;
+            case "boat":
+                return PH_BOATS;
+            case "plane":
+                return PH_PLANES;
+            case "helicopter":
+                return PH_HELICOPTERS;
+            default:
+                return PH_CARS; // automobile, trailer, train, rc, unknown
         }
     }
+
+    /**
+     * Override this or change the implementation to match whatever field your
+     * HandlingData exposes for the vehicle type.
+     *
+     * Example (if HandlingData has a vehicleTypeProperty()):
+     *   return h.vehicleTypeProperty().get();
+     *
+     * If it does NOT, return null and sectionOf() will default to CARS.
+     */
+    private String vehicleType(HandlingData h) {
+        // TODO: replace with the actual accessor on your HandlingData model,
+        // e.g. h.vehicleTypeProperty().get() or h.getVehicleType().
+        return null;
+    }
+
+    // ------------------------------------------------------------------
+    // Line formatting
+    // ------------------------------------------------------------------
 
     private String formatCarLine(HandlingData c) {
         return String.format(Locale.ROOT,
@@ -178,10 +180,14 @@ public class CfgWriter {
         );
     }
 
+    private static String joinLines(List<String> lines) {
+        if (lines == null || lines.isEmpty()) return "";
+        return String.join("\r\n", lines);
+    }
+
     private static String padHex(String hex, int width) {
         if (hex == null || hex.isBlank()) return "0";
         String h = hex.toUpperCase(Locale.ROOT);
-        // Strip only genuine leading zeros, keep at least one digit
         h = h.replaceFirst("^0+(?=.)", "");
         if (h.length() >= width) return h;
         return "0".repeat(width - h.length()) + h;

@@ -95,31 +95,33 @@ public class MainController {
         colMaxVelocity.setCellValueFactory(c -> c.getValue().maxVelocityProperty());
 
         colAction.setCellFactory(c -> new TableCell<HandlingData, Void>(){
-            Button view = new Button("view");
-            Button edit = new Button("Edit");
-            HBox actionButtonBox = new HBox(view, edit);
+            private final Button view = new Button("view");
+            private final Button edit = new Button("Edit");
+            private final HBox box = new HBox(5, view, edit);
 
             {
-                view.setOnAction(e->{
-                    HandlingData row = getTableView().getItems().get(getIndex());
-                    int modelId = row.modelIdProperty().get();
-                    logger.info("View Item {}", modelId);
-                    handleViewCarData(modelId);
+                view.setOnAction(e -> {
+                    HandlingData row = getTableRow() == null ? null : getTableRow().getItem();
+                    if (row != null) handleViewCarData(row.modelIdProperty().get());
                 });
-
-                edit.setOnAction(e->{
-                    HandlingData row = getTableView().getItems().get(getIndex());
-                    int modelId = row.modelIdProperty().get();
-                    logger.info("Edit Item {}", modelId);
-                    handleEditCarData(modelId);
+                edit.setOnAction(e -> {
+                    HandlingData row = getTableRow() == null ? null : getTableRow().getItem();
+                    if (row != null) handleEditCarData(row.modelIdProperty().get());
                 });
             }
-
 
             @Override
             protected void updateItem(Void item, boolean empty) {
                 super.updateItem(item, empty);
-                setGraphic(empty ? null : actionButtonBox);
+                if (empty || getTableRow() == null || getTableRow().getItem() == null) {
+                    setGraphic(null);
+                    return;
+                }
+                HandlingData row = getTableRow().getItem();
+                boolean valid = row.modelIdProperty().get() != 0;
+                edit.setVisible(valid);
+                edit.setManaged(valid);
+                setGraphic(box);
             }
         });
     }

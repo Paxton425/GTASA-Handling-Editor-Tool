@@ -784,3 +784,82 @@ Caused by: java.lang.reflect.InaccessibleObjectException: Unable to make public 
 2026-12-14 02:37:52 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
 2026-12-14 02:38:18 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Exported 210 entries to C:\Users\phill\Documents\Other\GTA_SA_BACKUP\txd\handling.cfg
 2026-12-14 02:41:25 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - View Item 402
+2026-12-18 10:41:14 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-18 10:41:14 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-18 10:47:25 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-18 10:47:25 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-18 10:58:34 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-18 10:58:35 [JavaFX Application Thread] ERROR com.application.gtahandlingeditor.controller.MainController - Error Opening File
+java.lang.NullPointerException: Cannot invoke "java.util.List.iterator()" because the return value of "com.application.gtahandlingeditor.model.VehicleDatabase.vehicles()" is null
+	at com.application.gtahandlingeditor/com.application.gtahandlingeditor.service.FileService.parseEntriesFromFile(FileService.java:91) ~[classes/:?]
+	at com.application.gtahandlingeditor/com.application.gtahandlingeditor.controller.MainController.handleOpenFile(MainController.java:209) [classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72) [?:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?]
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270) [javafx-base-21.0.6-win.jar:?]
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84) [javafx-fxml-21.0.6-win.jar:?]
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1853) [javafx-fxml-21.0.6-win.jar:?]
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1726) [javafx-fxml-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198) [javafx-base-21.0.6-win.jar:?]
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8875) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203) [javafx-controls-21.0.6-win.jar:?]
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:207) [javafx-controls-21.0.6-win.jar:?]
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274) [javafx-controls-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54) [javafx-base-21.0.6-win.jar:?]
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198) [javafx-base-21.0.6-win.jar:?]
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3984) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1890) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2708) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301) [javafx-graphics-21.0.6-win.jar:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:138) [?:?]
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:551) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:937) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method) [javafx-graphics-21.0.6-win.jar:?]
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185) [javafx-graphics-21.0.6-win.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?]
+2026-12-18 11:06:41 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-18 11:06:41 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-18 11:37:06 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-18 11:37:07 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-18 15:22:10 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-18 15:22:10 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-18 15:24:56 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Exported 210 entries to C:\Users\phill\Documents\Other\GTA_SA_BACKUP\txd\handling.cfg
+2026-12-18 15:47:49 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-18 15:47:49 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-18 16:48:21 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - File Name: handling.cfg
+2026-12-18 16:48:21 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Parsed 210 handling entries
+2026-12-18 16:48:31 [JavaFX Application Thread] INFO  com.application.gtahandlingeditor.controller.MainController - Exported 210 entries to C:\Users\phill\Documents\Other\GTA_SA_BACKUP\txd\handling.cfg
